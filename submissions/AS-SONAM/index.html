@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="AutoSoft Practice Login and Signup">
+
+  <title>AutoSoft | Welcome</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="auth-wrapper">
+
+    <section class="auth-card">
+
+      <!-- Brand -->
+      <div class="brand">
+        <div class="logo-dot">A</div>
+        <span>AutoSoft <small>Practice</small></span>
+      </div>
+
+      <!-- Heading -->
+      <div class="heading">
+        <h1 id="form-title">Welcome Back</h1>
+
+        <p id="form-subtitle" class="subtitle">
+          Login to continue your internship journey.
+        </p>
+      </div>
+
+      <!-- Login / Signup Switch -->
+      <div class="mode-switch" role="tablist">
+
+        <button
+          type="button"
+          id="btn-mode-login"
+          class="mode-btn active"
+          role="tab"
+          aria-selected="true">
+          Login
+        </button>
+
+        <button
+          type="button"
+          id="btn-mode-signup"
+          class="mode-btn"
+          role="tab"
+          aria-selected="false">
+          Sign Up
+        </button>
+
+      </div>
+
+      <!-- Login Form -->
+      <form id="login-form" class="auth-form active" novalidate>
+
+        <div class="field">
+          <label for="login-email">Email Address</label>
+
+          <input
+            type="email"
+            id="login-email"
+            placeholder="Enter your email"
+            autocomplete="email"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="login-password">Password</label>
+
+          <div class="password-wrap">
+
+            <input
+              type="password"
+              id="login-password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required>
+
+            <button
+              type="button"
+              class="toggle-pass"
+              data-target="login-password">
+              Show
+            </button>
+
+          </div>
+        </div>
+
+        <div class="row-between">
+
+          <label class="checkbox-label">
+            <input type="checkbox" id="remember-me">
+            <span>Remember me</span>
+          </label>
+
+          <a href="#" id="forgot-link" class="link-muted">
+            Forgot password?
+          </a>
+
+        </div>
+
+        <button type="submit" class="submit-btn">
+          Login
+        </button>
+
+      </form>
+
+      <!-- Signup Form -->
+      <form id="signup-form" class="auth-form" novalidate>
+
+        <div class="field">
+          <label for="signup-name">Full Name</label>
+
+          <input
+            type="text"
+            id="signup-name"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="signup-email">Email Address</label>
+
+          <input
+            type="email"
+            id="signup-email"
+            placeholder="Enter your email"
+            autocomplete="email"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="signup-password">Password</label>
+
+          <div class="password-wrap">
+
+            <input
+              type="password"
+              id="signup-password"
+              placeholder="Minimum 6 characters"
+              autocomplete="new-password"
+              required>
+
+            <button
+              type="button"
+              class="toggle-pass"
+              data-target="signup-password">
+              Show
+            </button>
+
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="signup-confirm">Confirm Password</label>
+
+          <div class="password-wrap">
+
+            <input
+              type="password"
+              id="signup-confirm"
+              placeholder="Confirm your password"
+              autocomplete="new-password"
+              required>
+
+            <button
+              type="button"
+              class="toggle-pass"
+              data-target="signup-confirm">
+              Show
+            </button>
+
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn">
+          Create Account
+        </button>
+
+      </form>
+
+      <!-- Status Message -->
+      <div
+        id="status-msg"
+        class="status-msg"
+        role="status"
+        aria-live="polite">
+      </div>
+
+      <!-- Footer -->
+      <p class="footer-note">
+        AutoSoft Practice
+        <span>Build. Learn. Grow.</span>
+      </p>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
